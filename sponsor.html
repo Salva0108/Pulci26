@@ -1,167 +1,60 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sponsor - Pulcinellamente</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Helvetica', sans-serif;
-      background-color: #1E2648;
-      color: #ffffff;
-      text-align: center;
-    }
-
-    header {
-    background-color: #4B9DAF;
-    padding: 20px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    text-align: left;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-
-    .header-buttons {
-      display: flex;
-      gap: 10px;
-    }
-
-    .header-buttons button {
-      padding: 8px 15px;
-      font-size: 1.1em;
-      border: none;
-      background-color: #1E2648;
-      font-family: 'Playfair Display', serif;
-      cursor: pointer;
-      border-radius: 5px;
-      color: #fff;
-      font-weight: bold;
-    }
-
-    .content {
-      padding: 40px 20px;
-    }
-
-    h2 {
-      font-size: 3em; 
-      color: #4B9DAF; 
-      font-family: 'Playfair Display', serif;
-      margin-bottom: 40px;
-    }
-
-    .sponsor-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      justify-items: center;
-      gap: 30px;
-    }
-
-    .sponsor-box {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 200px;
-      height: 200px;
-    }
-
-    .sponsor-box img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-    }
-
-    .white-bg {
-      background-color: white;
-      padding: 20px;
-      border-radius: 0;
-    }
-
-    @media (max-width: 768px) {
-      .sponsor-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-      }
-
-      .sponsor-box {
-        width: 140px;
-        height: 140px;
-      }
-
-      .header-buttons {
-        margin: 10px 0 0 0;
-        text-align: center;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .header-buttons {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-end;
-        width: 100%;
-        padding-right: 20px;
-      }
-
-      .header-buttons button {
-        margin-top: 10px;
-        width: 100%;
-        font-size: 1em;
-        padding: 10px 12px;
-      }
-
-      header {
-        flex-direction: column;
-        text-align: center;
-        height: auto;
-      }
-
-      header img {
-        margin-bottom: 10px;
-      }
-    }
-
-    @media (max-width: 480px) {
-      .sponsor-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .sponsor-box {
-        width: 120px;
-        height: 120px;
-      }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sponsor · PulciNellaMente</title>
+  <meta name="description" content="Gli sponsor della Rassegna Nazionale di Teatro Scuola PulciNellaMente.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header style="display: flex; justify-content: space-between; align-items: center;">
-    <img src="logonew.png" alt="Logo Pulcinellamente" style="max-height: 100px;">
-    <div class="header-buttons">
-      <button onclick="window.location.href='index.html';">Home</button>
-      <button onclick="window.location.href='info.html';">Info e Contatti</button>
-      <button onclick="window.location.href='sponsor.html';">Sponsor</button>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="logonew.png" alt="PulciNellaMente" width="420" height="206"></a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="sponsor.html" aria-current="page">Sponsor</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
   </header>
 
-  <div class="content">
-    <h2 style="font-size: 3em; color: #4B9DAF; font-family: 'Playfair Display', serif;">I nostri sponsor</h2>
-    <div class="sponsor-grid">
-      <div class="sponsor-box"><img src="sponsor1.jpg" alt="Sponsor 1" style="background-color: white;" /></div>
-      <div class="sponsor-box white-bg"><img src="sponsor2.jpg" alt="Sponsor 2" style="background-color: white;" /></div>
-      <div class="sponsor-box white-bg"><img src="sponsor3.jpg" alt="Sponsor 3" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor4.jpg" alt="Sponsor 4" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor5.jpg" alt="Sponsor 5" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor6.jpg" alt="Sponsor 6" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor7.jpeg" alt="Sponsor 7" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor8.png" alt="Sponsor 8" style="background-color: white;" /></div>
-      <div class="sponsor-box"><img src="sponsor9.jpg" alt="Sponsor 9" style="background-color: white;" /></div>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">Grazie a chi ci sostiene</p>
+        <h1 class="page-title" style="margin-bottom: 28px">I nostri sponsor</h1>
+        <div class="sponsor-grid">
+          <div class="card"><img src="sponsor1.jpg" alt="Sponsor 1" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor2.jpg" alt="Sponsor 2" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor3.jpg" alt="Sponsor 3" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor4.jpg" alt="Sponsor 4" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor5.jpg" alt="Sponsor 5" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor6.jpg" alt="Sponsor 6" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor7.jpeg" alt="Sponsor 7" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor8.png" alt="Sponsor 8" loading="lazy" decoding="async"></div>
+          <div class="card"><img src="sponsor9.jpg" alt="Sponsor 9" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="logonew.png" alt="PulciNellaMente" width="420" height="206" loading="lazy" decoding="async">
+      <div>Associazione Il Colibrì · Via F. Parri, 8 · 81030 Sant'Arpino (CE)</div>
+      <nav class="foot-links" aria-label="Menu a piè di pagina">
+        <a href="index.html">Home</a>
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
-  </div>
+  </footer>
 
 </body>
 </html>

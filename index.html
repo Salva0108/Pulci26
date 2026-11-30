@@ -3,238 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pulcinellamente</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400&display=swap" rel="stylesheet">
-  <style>
-  body {
-    margin: 0;
-    padding: 0;
-    font-family: 'Helvetica', sans-serif;
-    background-color: #1E2648;
-    color: #ffffff;
-    text-align: center;
-  }
-
-  header {
-    background-color: #4B9DAF;
-    padding: 20px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    text-align: left;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-
-  h1 {
-    margin: 0;
-    font-size: 2.2em;
-    color: #000;
-    font-family: 'Playfair Display', serif;
-  }
-
-  .header-buttons {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-  }
-
-  .header-buttons button {
-    padding: 8px 15px;
-    font-size: 1.1em;
-    border: none;
-    background-color: transparent;
-    font-family: 'Playfair Display', serif;
-    cursor: pointer;
-    background-color: #1E2648;
-    border-radius: 5px;
-    color: #fff;
-  }
-
-  .content {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 40px 20px;
-    flex-wrap: wrap;
-    text-align: center;
-  }
-
-  .description {
-    max-width: 45%;
-    font-size: 1.2em;
-    font-family: 'Lora', serif;
-    margin-right: 20px;
-    text-align: left;
-  }
-
-  .poster,
-  .buttons {
-    max-width: 45%;
-    height: auto;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-    padding: 20px;
-    border-radius: 10px;
-    background-color: #1E2648;
-    margin: 20px 0;
-  }
-
-  .buttons {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-end;
-    align-self: flex-end;
-    background-color: transparent;
-    border: none;
-    padding: 0;
-    margin-top: 20px;
-  }
-
-  .button {
-    display: block;
-    background-color: #4B9DAF;
-    color: white;
-    padding: 15px 0;
-    font-size: 1.2em;
-    text-decoration: none;
-    border-radius: 5px;
-    margin-top: 20px;
-    width: 100%;
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  @media (max-width: 600px) {
-    .content {
-      flex-direction: column;
-      text-align: center;
-    }
-
-    .description {
-      font-size: 1em;
-      max-width: 100%;
-      margin: 10px 0;
-    }
-
-    .poster,
-    .buttons {
-      width: 100%;
-      margin: 0 auto;
-      padding: 0;
-    }
-
-    .poster {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .button {
-      font-size: 1.4em;
-      padding: 16px 0;
-    }
-
-    h2 {
-      font-size: 2em;
-      margin-bottom: 20px;
-    }
-
-    .poster img {
-      max-width: 100%;
-      width: 100%;
-      height: auto;
-      object-fit: contain;
-    }
-
-    .header-buttons {
-      flex-direction: column;
-      align-items: flex-end;
-    }
-
-    .header-buttons button {
-      margin-top: 10px;
-      width: 100%;
-      text-align: right;
-    }
-  }
-
-  @media (min-width: 600px) {
-    .content {
-      flex-direction: row;
-    }
-
-    .description {
-      max-width: 45%;
-    }
-
-    .poster {
-      max-width: 45%;
-    }
-
-    .sfondo {
-      background-color: transparent;
-    }
-
-    .poster img {
-      max-width: 80%;
-      height: auto;
-      object-fit: contain;
-    }
-  }
-</style>
+  <title>PulciNellaMente · XXVII Rassegna Nazionale di Teatro Scuola</title>
+  <meta name="description" content="XXVII Rassegna Nazionale di Teatro Scuola PulciNellaMente, Sant'Arpino (CE), 10–16 maggio 2027. Bandi aperti: regolamenti e schede di adesione delle sezioni A, B e C.">
+  <meta property="og:title" content="PulciNellaMente · Bandi aperti XXVII edizione">
+  <meta property="og:description" content="Rassegna Nazionale di Teatro Scuola, Sant'Arpino (CE), 10–16 maggio 2027. Adesioni entro il 6 febbraio 2027.">
+  <meta property="og:image" content="loc27.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <img src="logonew.png" alt="Logo Pulcinellamente" style="max-height: 100px;">
-    <div class="header-buttons">
-      <button onclick="window.location.href='index.html';">Home</button>
-      <button onclick="window.location.href='info.html';">Info e Contatti</button>
-      <button onclick="window.location.href='sponsor.html';">Sponsor</button>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="logonew.png" alt="PulciNellaMente" width="420" height="206"></a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="sponsor.html">Sponsor</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
   </header>
 
-  <div class="content">
-    <div class="description">
-      <h2 style="font-size: 3em; color: #4B9DAF; font-family: 'Playfair Display', serif;">PulciNellaMente XXVII</h2>
-      <h3 style="font-size: 1.8em; color: #4B9DAF; font-family: 'Playfair Display', serif; margin-top: -0.5em;">Iscrizioni aperte!!</h3>
-      <p>
-        Ritorna la Rassegna Nazionale di Teatro – Scuola “PulciNellaMente”. Giunta alla ventiseiesima edizione, è ritenuta tra i più importanti e prestigiosi appuntamenti culturali e di Teatro Scuola in Italia.
-        <br><br>
-        Anche quest’anno, grandissimi e prestigiosi nomi e “firme” illustri saranno nostri compagni di viaggio e la loro preziosa presenza e appoggio ci sosterranno in questa nostra ennesima impresa culturale, e alimenteranno la nostra tenacia nel sostenere l’idea utopica eppure plausibile che è la nostra rassegna.
-        <br><br>
-        Ma, soprattutto, saranno ancora una volta gli sguardi, le intense emozioni delle migliaia di ragazzi e giovani attori che vi parteciperanno che costituiranno nutrimento essenziale e che ci indicheranno la via maestra da seguire.
-      </p>
-    </div>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
 
-    <!-- Locandina separata -->
-    <div class="poster">
-      <div class="sfondo">
-        <img src="loc26.jpg" alt="Locandina Pulcinellamente">
+        <div>
+          <h1><span class="pre"><span class="num">XXVII</span> Rassegna Nazionale</span>PulciNellaMente</h1>
+          <p class="sub">di Teatro Scuola</p>
+          <div class="meta">
+            <span>10–16 maggio 2027</span>
+            <span>Sant'Arpino (CE)</span>
+          </div>
+          <div class="badge"><strong>Bandi aperti!</strong><span>Adesioni entro il 6 febbraio 2027</span></div>
+
+          <div class="sections">
+            <a class="sec" href="sezA.pdf" target="_blank" rel="noopener">
+              <span class="letter">A</span>
+              <span><span class="name">PulciNellaMente</span><span class="desc" style="display:block">Teatro · spettacoli delle scuole, max 45 minuti</span></span>
+              <span class="dl">Regolamento PDF</span>
+            </a>
+            <a class="sec" href="sezB.pdf" target="_blank" rel="noopener">
+              <span class="letter">B</span>
+              <span><span class="name">PulCinemaMente</span><span class="desc" style="display:block">Corti, video-documentari e spot sociali, max 15 minuti</span></span>
+              <span class="dl">Regolamento PDF</span>
+            </a>
+            <a class="sec" href="sezC.pdf" target="_blank" rel="noopener">
+              <span class="letter">C</span>
+              <span><span class="name">S…Pulciando</span><span class="desc" style="display:block">Happening e ricerca: scrittura, musica, canto, danza, cabaret, max 15 minuti</span></span>
+              <span class="dl">Regolamento PDF</span>
+            </a>
+          </div>
+
+          <p class="howto">Ogni PDF contiene il regolamento e la scheda di adesione. La scheda compilata va inviata a <a href="mailto:rtspulcinellamente@libero.it">rtspulcinellamente@libero.it</a> entro il <strong>6 febbraio 2027</strong>.</p>
+        </div>
+
+        <figure class="poster">
+          <img fetchpriority="high" src="loc27.jpg" alt="Locandina: bandi aperti per la XXVII Rassegna Nazionale PulciNellaMente di Teatro Scuola" width="1200" height="1500">
+        </figure>
+
       </div>
-        <a href="sezA.pdf" target="_blank" class="button">Sez. A - PulciNellaMente</a>
-        <a href="sezB.pdf" target="_blank" class="button">Sez. B - PulCinemaMente</a>
-        <a href="sezC.pdf" target="_blank" class="button">Sez. C - Spulciando</a>
+    </section>
 
+    <section class="section">
+      <div class="wrap prose">
+        <h2 class="section-title">La Rassegna</h2>
+        <p>Ritorna la Rassegna Nazionale di Teatro – Scuola “PulciNellaMente”. Giunta alla ventisettesima edizione, è ritenuta tra i più importanti e prestigiosi appuntamenti culturali e di Teatro Scuola in Italia.</p>
+        <p>Anche quest’anno, grandissimi e prestigiosi nomi e “firme” illustri saranno nostri compagni di viaggio e la loro preziosa presenza e appoggio ci sosterranno in questa nostra ennesima impresa culturale, e alimenteranno la nostra tenacia nel sostenere l’idea utopica eppure plausibile che è la nostra rassegna.</p>
+        <p>Ma, soprattutto, saranno ancora una volta gli sguardi, le intense emozioni delle migliaia di ragazzi e giovani attori che vi parteciperanno che costituiranno nutrimento essenziale e che ci indicheranno la via maestra da seguire.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title" style="text-align:center">Ringraziamo i nostri sponsor</h2>
+        <div class="video-box">
+          <video data-src="sponsor.mp4" poster="sponsor-poster.jpg" preload="none" loop muted playsinline width="960" height="720"></video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="logonew.png" alt="PulciNellaMente" width="420" height="206" loading="lazy">
+      <div>Associazione Il Colibrì · Via F. Parri, 8 · 81030 Sant'Arpino (CE)</div>
+      <nav class="foot-links" aria-label="Menu a piè di pagina">
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="sponsor.html">Sponsor</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
-  </div>
-<!-- Sponsor -->
-  <div style="text-align: center; padding: 40px 20px;">
-    <h2 style="font-size: 2em; color: #4B9DAF; font-family: 'Playfair Display', serif;">Ringraziamo i nostri sponsor</h2>
-    <video 
-      src="sponsor.mp4" 
-      autoplay 
-      loop 
-      muted 
-      playsinline
-      style="max-width: 80%; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.4);">
-    </video>
-  </div>
+  </footer>
+
+  <script>
+    // Il video degli sponsor si scarica solo quando sta per entrare nello schermo
+    (function () {
+      var v = document.querySelector('video[data-src]');
+      if (!v) return;
+      function start() { v.src = v.dataset.src; v.play().catch(function () {}); }
+      if (!('IntersectionObserver' in window)) { start(); return; }
+      var io = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) { start(); io.disconnect(); }
+      }, { rootMargin: '300px' });
+      io.observe(v);
+    })();
+  </script>
+
 </body>
 </html>

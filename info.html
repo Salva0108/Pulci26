@@ -2,282 +2,111 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Info e Contatti - Pulcinellamente</title>
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Helvetica', sans-serif;
-      background-color: #1E2648;
-      color: #ffffff;
-      text-align: center;
-    }
-
-    header {
-    background-color: #4B9DAF;
-    padding: 20px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    text-align: left;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-
-    header h1 {
-      text-align: left;
-      margin: 0;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 2.2em;
-      color: #000;
-      font-family: 'Playfair Display', serif;
-    }
-
-    .header-buttons {
-      display: flex;
-      gap: 10px;
-    }
-
-    .header-buttons button {
-      padding: 8px 15px;
-      font-size: 1.1em;
-      border: none;
-      background-color: #1E2648;
-      font-family: 'Playfair Display', serif;
-      cursor: pointer;
-      border-radius: 5px;
-      color: #fff;
-      font-weight: bold; /* Aggiunto per il grassetto */
-    }
-
-    .content {
-      padding: 40px 20px;
-    }
-
-    .contact-info {
-      max-width: 600px;
-      margin: 0 auto 30px auto;
-      font-size: 1.2em;
-      text-align: left;
-      font-family: 'Lora', serif;
-    }
-
-    .contact-info a {
-      color: #fff;
-      text-decoration: none;
-    }
-
-    .contact-info a:hover {
-      text-decoration: underline;
-    }
-
-    .contact-columns {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-      margin-top: 20px;
-    }
-
-    .contact-block {
-      flex: 1 1 250px;
-      max-width: 32%;
-      padding: 15px 18px;
-      text-align: center;
-      background-color: #4B9DAF;
-      color: #fff;
-      border-radius: 10px;
-    }
-
-    .contact-block p {
-      word-break: break-word;
-    }
-
-    /* Mappa e immagini degli ideatori - Responsività */
-    .contact-block img {
-      width: 80px; /* Impostiamo una larghezza massima per le immagini degli ideatori */
-      height: 80px;
-      border-radius: 50%;
-      object-fit: cover;
-      margin-bottom: 10px;
-    }
-
-    .contact-info img {
-      max-width: 100%; /* Garantisce che la mappa sia responsiva */
-      height: auto;
-    }
-
-    /* Ottimizzazione della mappa per dispositivi mobili */
-    @media (max-width: 768px) {
-      .contact-info img {
-        width: 100%; /* Mappa occupa tutta la larghezza disponibile */
-        max-width: 400px; /* Impedisce che la mappa diventi troppo grande */
-      }
-
-      /* Ideatori - Riduciamo le dimensioni delle immagini per dispositivi mobili */
-      .contact-block img {
-        width: 60px; /* Riduciamo le dimensioni per le immagini degli ideatori */
-        height: 60px;
-      }
-    }
-
-    /* Responsive styles for mobile */
-    @media (max-width: 768px) {
-      .contact-columns {
-        flex-direction: column;
-        align-items: center;
-      }
-
-      .contact-block {
-        max-width: 100%;
-        margin-bottom: 20px;
-        padding: 10px;
-        background-color: #4B9DAF;
-        color: #fff;
-        border-radius: 10px;
-      }
-
-      header h1 {
-        font-size: 1.8em;
-        line-height: 80px;
-      }
-
-      .header-buttons button {
-        padding: 10px 12px;
-        font-size: 1em;
-      }
-
-      /* Contenuto degli ideatori */
-      .contact-block {
-        text-align: center;
-      }
-
-      .contact-block img {
-        margin: 0 auto 10px;
-      }
-
-      /* Modifica dimensione della mappa */
-      .contact-block img {
-        max-width: 100%;
-        height: auto;
-      }
-
-      .thumbnail {
-        width: 80px;
-        height: 80px;
-        margin: 0 auto 10px;
-      }
-
-      .header-buttons {
-        flex-direction: column;
-        align-items: flex-end;
-      }
-
-      .header-buttons button {
-        margin-top: 10px;
-        width: 100%;
-      }
-    }
-
-    /* Ottimizzazione su schermi molto piccoli */
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 1.6em;
-      }
-
-      .header-buttons button {
-        font-size: 1em;
-        padding: 10px 12px;
-      }
-    }
-
-  </style>
-  <!-- Google Fonts: Playfair Display -->
-  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Info e contatti · PulciNellaMente</title>
+  <meta name="description" content="Contatti della Rassegna Nazionale di Teatro Scuola PulciNellaMente, Sant'Arpino (CE).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header style="display: flex; justify-content: space-between; align-items: center;">
-    <img src="logonew.png" alt="Logo Pulcinellamente" style="max-height: 100px; height: auto; width: auto;">
-    <div class="header-buttons">
-      <button onclick="window.location.href='index.html';">Home</button>
-      <button onclick="window.location.href='info.html';">Info e Contatti</button>
-      <button onclick="window.location.href='sponsor.html';">Sponsor</button>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="logonew.png" alt="PulciNellaMente" width="420" height="206"></a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="sponsor.html">Sponsor</a>
+        <a href="info.html" aria-current="page">Info e contatti</a>
+      </nav>
     </div>
   </header>
 
-  <div class="content">
-    <h2 style="font-size: 3em; color: #4B9DAF; font-family: 'Playfair Display', serif;">PulciNellaMente</h2>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">PulciNellaMente</p>
+        <h1 class="page-title">Info e contatti</h1>
 
-    <div class="contact-info">
-      <h3 style="text-align: center;">Info e Contatti</h3>
-      <div class="contact-columns">
-        <div class="contact-block">
-          <h4>Email</h4>
-          <p><a href="javascript:void(0);" onclick="copyToClipboard('info@pulcinellamente.it')">info@pulcinellamente.it</a></p>
-        </div>
-        <div class="contact-block">
-          <h4>Telefono</h4>
-          <p><a href="javascript:void(0);" onclick="copyToClipboard('+39 347 626 1311')">+39 347 626 1311</a></p>
-        </div>
-        <div class="contact-block">
-          <h4>Indirizzo</h4>
-          <p>
-            Via F. Parri, 8<br>
-            81030 Sant'Arpino (CE)
-            <br>
-            <a href="https://www.google.com/maps?q=Via+F.+Parri,+8,+81030+Sant'Arpino+(CE)" target="_blank">
-            <img src="maps.jpg" alt="Visualizza su Google Maps" style="width: 100%; max-width: 400px; height: auto; display: block; margin: 0 auto; border-radius: 8px;" />
+        <div class="grid cols-3" style="margin-top: 28px">
+          <div class="card">
+            <h3>Email</h3>
+            <ul class="contact-list">
+              <li><a href="mailto:info@pulcinellamente.it">info@pulcinellamente.it</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Telefono</h3>
+            <ul class="contact-list">
+              <li><a href="tel:+393476261311">+39 347 626 1311</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Indirizzo</h3>
+            <p>Via F. Parri, 8<br>81030 Sant'Arpino (CE)</p>
+            <a class="map" href="https://www.google.com/maps?q=Via+F.+Parri,+8,+81030+Sant'Arpino+(CE)" target="_blank" rel="noopener">
+              <img src="maps.jpg" alt="Apri l'indirizzo su Google Maps">
             </a>
-          </p>
-        </div>
-      </div>
-
-      <h3 style="margin-top: 40px; text-align: center;">Gli ideatori di PulciNellaMente</h3>
-      <div class="contact-columns">
-        <div class="contact-block">
-          <img src="carmela.jpg" alt="Carmela Barbato" class="thumbnail">
-          <div style="word-wrap: break-word; overflow-wrap: break-word;">
-            <p><strong>Carmela Barbato</strong><br>Direzione Culturale<br>
-              Tel. <a href="javascript:void(0);" onclick="copyToClipboard('338 482 1383')">338 482 1383</a><br>
-              <a href="javascript:void(0);" onclick="copyToClipboard('carmelabarbato@gmail.com')">carmelabarbato@gmail.com</a>
-            </p>
           </div>
         </div>
-        <div class="contact-block">
-          <img src="elpidio.jpg" alt="Elpidio Iorio" class="thumbnail">
-          <p><strong>Elpidio Iorio</strong><br>Direzione Generale<br>
-            Tel. <a href="javascript:void(0);" onclick="copyToClipboard('347 626 1311')">347 626 1311</a><br>
-            <a href="javascript:void(0);" onclick="copyToClipboard('elpidioiorio@libero.it')">elpidioiorio@libero.it</a>
-          </p>
-        </div>
-        <div class="contact-block">
-          <img src="antonio.jpg" alt="Antonio Iavazzo" class="thumbnail">
-          <p><strong>Antonio Iavazzo</strong><br>Direzione Artistica<br>
-            Tel. <a href="javascript:void(0);" onclick="copyToClipboard('338 992 4524')">338 992 4524</a><br>
-            <a href="javascript:void(0);" onclick="copyToClipboard('info@antonioiavazzo.it')">info@antonioiavazzo.it</a>
-          </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 8px">
+      <div class="wrap">
+        <h2 class="section-title">Gli ideatori di PulciNellaMente</h2>
+        <div class="grid cols-3">
+          <div class="card person">
+            <img src="carmela.jpg" alt="Carmela Barbato">
+            <div>
+              <h3>Carmela Barbato</h3>
+              <div class="role">Direzione Culturale</div>
+              <ul class="contact-list">
+                <li><a href="tel:+393384821383">338 482 1383</a></li>
+                <li><a href="mailto:carmelabarbato@gmail.com">carmelabarbato@gmail.com</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card person">
+            <img src="elpidio.jpg" alt="Elpidio Iorio">
+            <div>
+              <h3>Elpidio Iorio</h3>
+              <div class="role">Direzione Generale</div>
+              <ul class="contact-list">
+                <li><a href="tel:+393476261311">347 626 1311</a></li>
+                <li><a href="mailto:elpidioiorio@libero.it">elpidioiorio@libero.it</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="card person">
+            <img src="antonio.jpg" alt="Antonio Iavazzo">
+            <div>
+              <h3>Antonio Iavazzo</h3>
+              <div class="role">Direzione Artistica</div>
+              <ul class="contact-list">
+                <li><a href="tel:+393389924524">338 992 4524</a></li>
+                <li><a href="mailto:info@antonioiavazzo.it">info@antonioiavazzo.it</a></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 
-  <script>
-    function copyToClipboard(text) {
-      var textArea = document.createElement("textarea");
-      textArea.value = text;
-      document.body.appendChild(textArea);
-      textArea.select();
-      document.execCommand("copy");
-      document.body.removeChild(textArea);
-      alert('Testo copiato: ' + text);
-    }
-  </script>
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="logonew.png" alt="PulciNellaMente" width="420" height="206" loading="lazy">
+      <div>Associazione Il Colibrì · Via F. Parri, 8 · 81030 Sant'Arpino (CE)</div>
+      <nav class="foot-links" aria-label="Menu a piè di pagina">
+        <a href="index.html">Home</a>
+        <a href="vincitori.html">Vincitori 2026</a>
+        <a href="sponsor.html">Sponsor</a>
+      </nav>
+    </div>
+  </footer>
 
 </body>
 </html>

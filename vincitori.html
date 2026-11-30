@@ -3,174 +3,191 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vincitori XXVI Edizione - PulciNellaMente</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400&display=swap" rel="stylesheet">
-  <style>
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Lora', serif;
-  background-color: #1E2648;
-  color: #ffffff;
-  text-align: center;
-}
-
-    header {
-    background-color: #4B9DAF;
-    padding: 20px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    text-align: left;
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-.header-buttons button {
-  padding: 8px 15px;
-  font-size: 1.1em;
-  border: none;
-  background-color: transparent;
-  font-family: 'Playfair Display', serif;
-  cursor: pointer;
-  background-color: #1E2648;
-  border-radius: 5px;
-  color: #fff;
-  margin-left: 10px;
-}
-
-h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.5em;
-  color: #4B9DAF;
-  margin-top: 30px;
-}
-
-h2 {
-  font-size: 1.8em;
-  margin: 40px 0 20px;
-  font-family: 'Playfair Display', serif;
-  color: #ffffff;
-}
-
-.category {
-  background-color: #ffffff;
-  color: #000;
-  width: 100%;
-  max-width: 300px;
-  margin: 20px auto;
-  padding: 20px;
-  border-radius: 10px;
-  box-sizing: border-box;
-}
-
-.category img {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  margin: 10px 0;
-}
-
-.category .school,
-.category .opera {
-  font-size: 1em;
-}
-
-.category-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-}
-
-@media (max-width: 768px) {
-  h1 {
-    font-size: 2em;
-  }
-
-  .header-buttons button {
-    font-size: 1em;
-    padding: 6px 12px;
-  }
-
-  .category {
-    max-width: 90%;
-  }
-
-  .category-container {
-    gap: 10px;
-  }
-
-  .category .school,
-  .category .opera {
-    font-size: 0.9em;
-  }
-}
-  </style>
+  <title>Vincitori XXVI edizione · PulciNellaMente</title>
+  <meta name="description" content="I vincitori della XXVI Rassegna Nazionale di Teatro Scuola PulciNellaMente.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <img src="logonew.png" alt="Logo Pulcinellamente" style="max-height: 80px;">
-    <div class="header-buttons">
-      <button onclick="window.location.href='index.html';">Home</button>
-      <button onclick="window.location.href='info.html';">Info e Contatti</button>
-      <button onclick="window.location.href='sponsor.html';">Sponsor</button>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="logonew.png" alt="PulciNellaMente" width="420" height="206"></a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="index.html">Home</a>
+        <a href="vincitori.html" aria-current="page">Vincitori 2026</a>
+        <a href="sponsor.html">Sponsor</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
   </header>
 
-  <h1>Vincitori XXVI Edizione</h1>
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">Edizione 2026</p>
+        <h1 class="page-title">Vincitori XXVI edizione</h1>
 
-  <!-- Sezione 1 -->
-  <h2>Primi premi Pulcinellamente</h2>
+        <div class="award-group">
+          <h2 class="section-title">Primi premi PulciNellaMente</h2>
+          <div class="award-grid">
+            <article class="award">
+              <img src="img1.jpg" alt="Assassinio sull&#x27;Oriente Express 2.0 – Liceo Classico &quot;Augusto&quot; – Roma" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">1° premio</div>
+                <div class="opera">Assassinio sull&#x27;Oriente Express 2.0</div>
+                <div class="school">Liceo Classico &quot;Augusto&quot; – Roma</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="img2.jpg" alt="Così è (se vi pare) – Liceo &quot;Galilei - Vanoni&quot; – Nardò (LE)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">1° premio</div>
+                <div class="opera">Così è (se vi pare)</div>
+                <div class="school">Liceo &quot;Galilei - Vanoni&quot; – Nardò (LE)</div>
+              </div>
+            </article>
+          </div>
+        </div>
 
-  <div class="category-container">
-    <div class="category">
-      <div class="title">1° PREMIO</div>
-      <img src="img1.jpg" alt="Premio 1">
-      <div class="school">Liceo Classico "Augusto" – Roma</div>
-      <div class="opera">Assassinio sull'Oriente Express 2.0</div>
+        <div class="award-group">
+          <h2 class="section-title">Segnalazioni PulciNellaMente</h2>
+          <div class="award-grid">
+            <article class="award">
+              <img src="s1.jpg" alt="Pullecenella: &#x27;o vico, &#x27;a corte e &#x27;a ffiera – Centro &quot;Zenit&quot; per persone con disabilità – Melito di Napoli (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio partecipazione esemplare</div>
+                <div class="opera">Pullecenella: &#x27;o vico, &#x27;a corte e &#x27;a ffiera</div>
+                <div class="school">Centro &quot;Zenit&quot; per persone con disabilità – Melito di Napoli (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s2.jpg" alt="Il viaggio e il viaggiatore! – Liceo &quot;Giordano Bruno&quot; – Arzano - Grumo Nevano (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio migliori coreografie</div>
+                <div class="opera">Il viaggio e il viaggiatore!</div>
+                <div class="school">Liceo &quot;Giordano Bruno&quot; – Arzano - Grumo Nevano (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s3.jpg" alt="A riveder le stelle – Liceo Scientifico &quot;Fermi&quot; – Aversa (CE)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore sceneggiatura</div>
+                <div class="opera">A riveder le stelle</div>
+                <div class="school">Liceo Scientifico &quot;Fermi&quot; – Aversa (CE)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s4.jpg" alt="Oh, my go(l)d! – Francesco Petrone del Liceo Classico e delle Scienze Umane &quot;F. Durante&quot; – Frattamaggiore (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore attore</div>
+                <div class="opera">Oh, my go(l)d!</div>
+                <div class="school">Francesco Petrone del Liceo Classico e delle Scienze Umane &quot;F. Durante&quot; – Frattamaggiore (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s5.jpg" alt="Le Troiane – Elisa Mangano del Liceo Statale “E. Ainis” – Messina" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore attrice</div>
+                <div class="opera">Le Troiane</div>
+                <div class="school">Elisa Mangano del Liceo Statale “E. Ainis” – Messina</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s6.jpg" alt="Mi rivolto dunque siamo – Liceo Classico e Musicale &quot;Cirillo&quot; – Aversa (CE)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio critica</div>
+                <div class="opera">Mi rivolto dunque siamo</div>
+                <div class="school">Liceo Classico e Musicale &quot;Cirillo&quot; – Aversa (CE)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s7.jpg" alt="Oh, my go(l)d! – Liceo Classico e delle Scienze Umane &quot;F. Durante&quot; – Frattamaggiore (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio critica</div>
+                <div class="opera">Oh, my go(l)d!</div>
+                <div class="school">Liceo Classico e delle Scienze Umane &quot;F. Durante&quot; – Frattamaggiore (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s8.jpg" alt="Se il cuore avesse una voce – I.C. &quot;Romeo-Cammisa&quot; – Sant’Antimo (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio pubblico</div>
+                <div class="opera">Se il cuore avesse una voce</div>
+                <div class="school">I.C. &quot;Romeo-Cammisa&quot; – Sant’Antimo (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="s9.jpg" alt="Le Troiane – Liceo Statale “E. Ainis” – Messina" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Premio PulcinOpera</div>
+                <div class="opera">Le Troiane</div>
+                <div class="school">Liceo Statale “E. Ainis” – Messina</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="award-group">
+          <h2 class="section-title">PulCinemaMente</h2>
+          <div class="award-grid">
+            <article class="award">
+              <img src="c1.jpg" alt="La storia siamo noi – Istituto Kidville – Giugliano in Campania (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore progetto</div>
+                <div class="opera">La storia siamo noi</div>
+                <div class="school">Istituto Kidville – Giugliano in Campania (NA)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="c2.jpg" alt="Come raggio di sole – Sc. Sec. di I° Gr. &quot;E. Fermi&quot; – Manduria (TA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore video</div>
+                <div class="opera">Come raggio di sole</div>
+                <div class="school">Sc. Sec. di I° Gr. &quot;E. Fermi&quot; – Manduria (TA)</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="award-group">
+          <h2 class="section-title">S…Pulciando</h2>
+          <div class="award-grid">
+            <article class="award">
+              <img src="sp1.jpg" alt="Re-cordis – Centro &quot;Pegaso&quot; – Capodrise (CE)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore interpretazione</div>
+                <div class="opera">Re-cordis</div>
+                <div class="school">Centro &quot;Pegaso&quot; – Capodrise (CE)</div>
+              </div>
+            </article>
+            <article class="award">
+              <img src="sp2.jpg" alt="Terra, acqua e fibre (Le fibre che danzano al vento) – I.S. &quot;G. Marconi&quot; – Giugliano in Campania (NA)" width="1200" height="960" loading="lazy" decoding="async">
+              <div class="body">
+                <div class="title">Migliore proposta</div>
+                <div class="opera">Terra, acqua e fibre (Le fibre che danzano al vento)</div>
+                <div class="school">I.S. &quot;G. Marconi&quot; – Giugliano in Campania (NA)</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="logonew.png" alt="PulciNellaMente" width="420" height="206" loading="lazy">
+      <div>Associazione Il Colibrì · Via F. Parri, 8 · 81030 Sant'Arpino (CE)</div>
+      <nav class="foot-links" aria-label="Menu a piè di pagina">
+        <a href="index.html">Home</a>
+        <a href="sponsor.html">Sponsor</a>
+        <a href="info.html">Info e contatti</a>
+      </nav>
     </div>
-
-    <div class="category">
-      <div class="title">1° PREMIO</div>
-      <img src="img2.jpg" alt="Premio 2">
-      <div class="school">Liceo "Galilei - Vanoni" – Nardò (LE)</div>
-      <div class="opera">Così è (se vi pare)</div>
-    </div>
-
-  </div>
-  <!-- Sezione 2 -->
-  <h2>Segnalazioni Pulcinellamente</h2>
-
-  <div class="category-container">
-    <div class="category"><div class="title">PREMIO PARTECIPAZIONE ESEMPLARE</div><img src="s1.jpg" alt="" style="background-color: white;"><div class="school">Centro "Zenit" per persone con disabilità - Melito di Napoli (NA) </div><div class="opera">Pullecenella: 'o vico, 'a corte e 'a ffiera</div></div>
-    <div class="category"><div class="title">PREMIO MIGLIORI COREOGRAFIE</div><img src="s2.jpg" alt="" style="background-color: white;"><div class="school">Liceo "Giordano Bruno" – Arzano - Grumo Nevano (NA)</div><div class="opera">Il viaggio e il viaggiatore!</div></div>
-    <div class="category"><div class="title">MIGLIORE SCENEGGIATURA</div><img src="s3.jpg" alt="" style="background-color: white;"><div class="school">Liceo Scientifico "Fermi" - Aversa (CE)</div><div class="opera">A riveder le stelle</div></div>
-    <div class="category"><div class="title">MIGLIORE ATTORE</div><img src="s4.jpg" alt="" style="background-color: white;"><div class="school">Francesco Petrone del Liceo Classico e delle Scienze Umane "F. Durante" - Frattamaggiore (NA)</div><div class="opera">Oh, my go(l)d!</div></div>
-    <div class="category"><div class="title">MIGLIORE ATTRICE</div><img src="s5.jpg" alt="" style="background-color: white;"><div class="school">Elisa Mangano del Liceo Statale “E. Ainis” – Messina</div><div class="opera">Le Troiane</div></div>
-    <div class="category"><div class="title">PREMIO CRITICA</div><img src="s6.jpg" alt="" style="background-color: white;"><div class="school">Liceo Classico e Musicale "Cirillo" - Aversa (CE)</div><div class="opera">Mi rivolto dunque siamo</div></div>
-    <div class="category"><div class="title">PREMIO CRITICA</div><img src="s7.jpg" alt="" style="background-color: white;"><div class="school">Liceo Classico e delle Scienze Umane "F. Durante" - Frattamaggiore (NA) </div><div class="opera">Oh, my go(l)d!</div></div>
-    <div class="category"><div class="title">PREMIO PUBBLICO</div><img src="s8.jpg" alt="" style="background-color: white;"><div class="school">I.C. "Romeo-Cammisa" - Sant’Antimo (NA) </div><div class="opera">Se il cuore avesse una voce</div></div>
-    <div class="category"><div class="title">PREMIO PULCINOPERA</div><img src="s9.jpg" alt="" style="background-color: white;"><div class="school">Liceo Statale “E. Ainis” – Messina </div><div class="opera">Le Troiane</div></div>
-    
-  </div>
-
-  <!-- Sezione 3 -->
-  <h2>PulCinemaMente</h2>
-
-  <div class="category-container">
-    <div class="category"><div class="title">MIGLIORE PROGETTO</div><img src="c1.jpg" alt="" style="background-color: white;"><div class="school">Istituto Kidville - Giugliano in Campania (NA)</div><div class="opera">La storia siamo noi</div></div>
-    <div class="category"><div class="title">MIGLIORE VIDEO</div><img src="c2.jpg" alt="" style="background-color: white;"><div class="school">Sc.Sec. di I° Gr. "E.Fermi" - Manduria (TA)</div><div class="opera">Come raggio di sole</div></div>
-  </div>
-  <!-- Sezione 4 -->
-  <h2>Selezione Spulciando</h2>
-
-  <div class="category-container">
-    <div class="category"><div class="title">MIGLIORE INTERPRETAZIONE</div><img src="sp1.jpg" alt="" style="background-color: white;"><div class="school">Centro "Pegaso" - Capodrise (CE)</div><div class="opera">Re-cordis</div></div>
-    <div class="category"><div class="title">MIGLIORE PROPOSTA</div><img src="sp2.jpg" alt="" style="background-color: white;"><div class="school">I.S. "G. Marconi" - Giugliano in Campania (NA)</div><div class="opera">Terra, acqua e fibre (Le fibre che danzano al vento)</div></div>
-  </div>
+  </footer>
 
 </body>
 </html>
